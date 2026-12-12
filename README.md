@@ -5,7 +5,7 @@
 <!-- ═══════════════════════════════════════════════════════════════════════════ -->
 
 <div align="center">
-  <img src="https://res.cloudinary.com/dpgfadtxn/image/upload/v1774272494/profile_banner_jd4htw.png" alt="Anish Tamang Banner" width="100%" />
+  <!-- <img src="https://res.cloudinary.com/dpgfadtxn/image/upload/v1774272494/profile_banner_jd4htw.png" alt="Anish Tamang Banner" width="100%" /> -->
 </div>
 
 <div align="center" style="margin-top: 22px;">
